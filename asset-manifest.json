@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Personal-Finance-Subscription-Tracker/static/css/main.05d15ea1.css",
+    "main.js": "/Personal-Finance-Subscription-Tracker/static/js/main.896f8400.js",
+    "index.html": "/Personal-Finance-Subscription-Tracker/index.html",
+    "main.05d15ea1.css.map": "/Personal-Finance-Subscription-Tracker/static/css/main.05d15ea1.css.map",
+    "main.896f8400.js.map": "/Personal-Finance-Subscription-Tracker/static/js/main.896f8400.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.05d15ea1.css",
+    "static/js/main.896f8400.js"
+  ]
+}
